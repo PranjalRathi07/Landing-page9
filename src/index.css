@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600&display=swap');
+
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Cormorant Garamond', ui-serif, Georgia, serif;
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+
+  --color-void: #050506;
+  --color-matte: #0c0c0e;
+  --color-charcoal: #141418;
+  --color-slate: #1a1a1f;
+  --color-gold: #c9a962;
+  --color-gold-light: #e8d5a8;
+  --color-champagne: #d4b896;
+  --color-gold-muted: #9a8350;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-matte);
+  color: #e8e6e3;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background-color: color-mix(in oklab, var(--color-gold) 35%, transparent);
+  color: #fff;
+}
